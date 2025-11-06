@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Damilare Samuel
 
-🎯 A passionate **Backend Developer** from Lagos, Nigeria  
+🎯 A passionate **Developer** from Lagos, Nigeria  
 💼 Open to internships and entry-level opportunities in backend development  
 🚀 Building robust APIs, automation tools, and practical software solutions
 
@@ -19,13 +19,13 @@
 ## 🔧 Tech Stack
 
 **Languages & Frameworks:**  
-`JavaScript` | `Node.js` | `TypeScript` | `Python` | `C` | `Express` | `FastAPI`  
+`JavaScript` | `Node.js` | `TypeScript` | `Python` | `C` | `Express` | `React`  
 
 **Databases:**  
 `PostgreSQL` | `MongoDB` | `MySQL`
 
 **Tools & Platforms:**  
-`Git & GitHub` | `VS Code` | `Firebase` | `AWS (EC2, S3)` | `Nginx` | `GitHub Actions`
+`Git & GitHub` | `VS Code` | `Firebase` | `AWS (EC2, S3)` | `Nginx` | `GitHub Actions`| `Nodemailer` | `DigitalOcean`
 
 ---
 
@@ -34,13 +34,20 @@
 ### 📝 Task Manager App  
 A task management system with full CRUD, time-based reminders, cron jobs, and email notifications.  
 **Stack:** Node.js, Sequelize, PostgreSQL, Nodemailer  
-[Repo →](https://github.com/Andred17/task-manager-app)
+[Live site](https://task-manager-frontend-8nkw.onrender.com)
 
 
 ### 📡 Telex  Bot  
 Sends weather reports to Telegram every hour using OpenWeatherMap API  
 **Stack:** Node.js, Telegram Bot API  
-[Repo →](https://github.com/Andred17/telex-integration)
+[Live site →](https://ibm-cloud-telex-integration.onrender.co)
+
+
+### 📡 Real-Estate-ecommerce App
+It is a full ecommercer mareplaplace website
+where you can list homes for sale and rent
+**Stack:** Node.js, React, MongoDB, Nodemailer, Jwt Auth.
+[Live site →](https://ecommerce-project1-cfyh.onrender.com)
 
 
 ---
@@ -49,7 +56,7 @@ Sends weather reports to Telegram every hour using OpenWeatherMap API
 
 - **Email:** [Damilaresam96@gmail.com](mailto:Damilaresam96@gmail.com)  
 - **GitHub:** [Andred17](https://github.com/Andred17)  
-- **LinkedIn:** [Damilaresam](https://linkedin.com/in/Damilaresam)
+- **LinkedIn:** [Damilaresam] linkedin.com/in/damilare-samuel-588b2b232)
 
 ---
 
