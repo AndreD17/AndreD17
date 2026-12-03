@@ -1,69 +1,155 @@
-# 👋 Hi, I'm Damilare Samuel
+# Hi, I'm Lawal Damilae Samuel 👋
 
-🎯 A passionate **Developer** from Lagos, Nigeria  
-💼 Open to internships and entry-level opportunities in backend development  
-🚀 Building robust APIs, automation tools, and practical software solutions
+### Backend Software Engineer | Node.js · TypeScript · Express.js · PostgreSQL
 
----
+I am a Backend Software Engineer focused on designing, building, and maintaining reliable backend systems, REST APIs, and database-driven applications.
 
-## 👨‍💻 About Me
+My work centres on building secure, scalable, and maintainable server-side applications, integrating third-party services, implementing authentication and authorisation, and developing practical solutions to real-world business problems.
 
-- 🎓 B.Tech in **Industrial Mathematics** from Federal University of Technology Akure (FUTA)
-- 💡 I love building tools that solve real-world problems
-- 🧠 Currently mastering **TypeScript**, **PostgreSQL**, and **CI/CD pipelines**
-- 🌐 I enjoy contributing to open-source projects and developer communities
-- 📈 Always learning — exploring system design, cloud infrastructure, and scalable architectures
+I have experience working on freelance software development engagements and independent engineering projects, with a particular interest in financial technology, payment infrastructure, and cloud-native applications.
 
----
-
-## 🔧 Tech Stack
-
-**Languages & Frameworks:**  
-`JavaScript` | `Node.js` | `TypeScript` | `Python` | `C` | `Express` | `React`  
-
-**Databases:**  
-`PostgreSQL` | `MongoDB` | `MySQL`
-
-**Tools & Platforms:**  
-`Git & GitHub` | `VS Code` | `Firebase` | `AWS (EC2, S3)` | `Nginx` | `GitHub Actions`| `Nodemailer` | `DigitalOcean`
+- 🔭 **Currently working on:** Backend systems, payment infrastructure, and API development.
+- 💻 **Primary stack:** Node.js, TypeScript, Express.js, PostgreSQL.
+- 🔐 **Areas of interest:** Backend architecture, payment systems, API security, database design, and distributed systems.
+- ☁️ **Infrastructure:** AWS, Docker, GitHub Actions, and CI/CD.
+- 🌱 **Currently exploring:** System design, cloud infrastructure, and backend performance optimisation.
+- 🤝 **Open to:** Backend engineering opportunities, international remote roles, and meaningful engineering collaborations.
 
 ---
 
-## 🛠️ Projects
+## 🛠️ Technical Skills
 
-### 📝 Task Manager App  
-A task management system with full CRUD, time-based reminders, cron jobs, and email notifications.  
-**Stack:** Node.js, Sequelize, PostgreSQL, Nodemailer  
-[Live site](https://task-manager-frontend-8nkw.onrender.com)
+### Backend Development
+- Node.js
+- TypeScript
+- JavaScript
+- Express.js
+- NestJS
+- Python
+- FastAPI
 
+### Databases
+- PostgreSQL
+- MySQL
+- MongoDB
+- Sequelize
+- Database design and optimisation
 
-### 📡 Telex  Bot  
-Sends weather reports to Telegram every hour using OpenWeatherMap API  
-**Stack:** Node.js, Telegram Bot API  
-[Live site →](https://ibm-cloud-telex-integration.onrender.co)
+### APIs & Architecture
+- REST API development
+- GraphQL
+- Authentication and authorisation
+- JWT and role-based access control (RBAC)
+- Webhooks and third-party integrations
+- API validation and error handling
+- Background jobs and asynchronous processing
 
+### Payments & Integrations
+- Stripe Checkout
+- Subscription management
+- Payment intent processing
+- Webhook verification
+- Refund workflows
+- Email notifications and transactional messaging
 
-### 📡 Real-Estate-ecommerce App
-It is a full ecommercer mareplaplace website
-where you can list homes for sale and rent
-**Stack:** Node.js, React, MongoDB, Nodemailer, Jwt Auth.
-[Live site →](https://ecommerce-project1-cfyh.onrender.com)
-
+### Tools & Infrastructure
+- Git and GitHub
+- Docker
+- GitHub Actions
+- AWS
+- Postman
+- Swagger / OpenAPI
+- Linux / WSL
+- Jira
 
 ---
 
-## 📫 Contact Me
+## 🚀 Featured Projects
 
-- **Email:** [Damilaresam96@gmail.com](mailto:Damilaresam96@gmail.com)  
-- **GitHub:** [Andred17](https://github.com/Andred17)  
-- **LinkedIn:** [Damilaresam] linkedin.com/in/damilare-samuel-588b2b232)
+### 1. Payment System Backend
+
+**TypeScript · Node.js · Express.js · PostgreSQL · Stripe**
+
+A backend payment application demonstrating payment processing, subscription management, and secure financial transaction workflows.
+
+Key implementations:
+- Stripe Checkout integration.
+- Subscription and payment management.
+- Webhook handling and event verification.
+- JWT authentication and role-based access control.
+- Administrative refund functionality.
+- Transactional email notifications.
+- Background processing and outbox patterns.
+- Automated backend testing.
+
+**Repository:** [Payment-System-Backend](https://github.com/AndreD17/Payment-System-Backend)
+
+### 2. Task Manager API
+
+**Node.js · Express.js · PostgreSQL · Sequelize**
+
+A task management backend focused on structured API development and application reliability.
+
+Key implementations:
+- RESTful CRUD operations.
+- User authentication and authorisation.
+- Database modelling and relationships.
+- Scheduled tasks and automated reminders.
+- Logging and API documentation.
+
+### 3. E-commerce and Marketplace Backend
+
+**Node.js · Express.js · MongoDB · React**
+
+Backend functionality for an e-commerce and marketplace application.
+
+Areas of implementation:
+- Authentication and user management.
+- Product and listing management.
+- Database integration.
+- API development.
+- Third-party service integrations.
+
+### 4. Additional API Projects
+
+I also work on smaller backend projects exploring API architecture, request validation, authentication, database operations, and automated testing.
 
 ---
 
-## ⚡ Fun Fact
+## 📊 Engineering Focus
 
-> I write code that even I sometimes can't believe works… but it does! 😄
+I am particularly interested in:
+
+- Building reliable and secure payment systems.
+- Designing REST APIs that are easy to maintain and extend.
+- Database performance and efficient query design.
+- Authentication, authorisation, and application security.
+- Asynchronous processing and background job architecture.
+- Cloud infrastructure and automated deployment pipelines.
+- Backend system design and scalability.
+
+I value clean architecture, readable code, meaningful testing, proper documentation, and solutions that address actual engineering requirements.
 
 ---
 
-⭐️ Don’t forget to star my repositories if you like my work!
+## 🎓 Education
+
+**Federal University of Technology, Akure (FUTA)**
+
+Bachelor of Technology (B.Tech), Industrial Mathematics
+
+My academic background provided a foundation in mathematical modelling, numerical methods, analytical reasoning, and problem-solving, which complements my work in software engineering.
+
+---
+
+## 🤝 Let's Connect
+
+I am open to connecting with engineering teams, recruiters, founders, and developers working on interesting backend and infrastructure projects.
+
+- **LinkedIn:** [Damilare Lawal](https://linkedin.com/in/Damilaresam)
+- **GitHub:** [@AndreD17](https://github.com/AndreD17)
+- **Email:** [Damilaresam96@gmail.com](mailto:Damilaresam96@gmail.com)
+
+---
+
+*Building practical backend solutions, one system at a time.*
